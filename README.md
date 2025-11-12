@@ -1,0 +1,3 @@
+The app.py code on run by the command "streamlit run app.py", gives you a web page, which displays or you  to enter your name. Then it takes you to the next window on clicking the lets go! button, to the webcam, where your facial expressions are shot, according to the webcam resolution and size. Then on ending the session, you'll get to see the kinds of expression you made, and all visualised data of them in percentage and a pie chart.
+This project is done within 24 hrs, using AI tools, and are open to further modifications and update.
+Uses: for fun, or to monitor your expressions, in appropriate situations.
