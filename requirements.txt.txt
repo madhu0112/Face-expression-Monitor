@@ -1,0 +1,7 @@
+streamlit==1.39.0
+opencv-python==4.10.0.84
+deepface==0.0.92
+tensorflow==2.12.0
+matplotlib==3.9.2
+pandas==2.2.3
+numpy==1.26.4
